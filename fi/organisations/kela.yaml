@@ -25,10 +25,16 @@ aliases:
     match: token_stem
   - value: Kanta-palvelut
     match: token_stem
+  - value: MyKanta
+    match: token_stem
 threatCategories:
   - credential_theft.online_banking
   - personal_data_theft
 reportTo:
+  # Kanta services (kanta.fi, omakanta.fi) are run by Kela. Kanta's own scam page,
+  # https://www.kanta.fi/tietoa-huijauksista (checked 2026-12-04), asks for scams made in
+  # the name of OmaKanta or Kanta services to be reported to this same address. The format
+  # allows one address per pack and one evidence page per address, so it stays here.
   - email: huijausilmoitukset@kela.fi
     evidence: https://www.kela.fi/about-scams
     checked: 2026-11-22
