@@ -1,0 +1,9 @@
+# Long form on purpose: no aliases, so a page that names the broker is not by itself a bank-credential flow.
+organisations:
+  - id: signicat.com
+    name: Signicat (identification broker)
+    category: identification_broker
+    domains:
+      - domain: signicat.com
+        relationship: owned
+        source: site-signicat

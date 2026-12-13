@@ -297,3 +297,38 @@ sources:
     url: https://www.omasp.fi/asioinnin-tueksi/turvallinen-asiointi/tietoturva-ja-huijaukset
     retrieved: 2026-11-16
     supports: "Oma Säästöpankki's own security and scams page, section Näin toimit huijaustilanteessa: tells people to email scam messages to its huijaushavainnot address (shown spam-protected)"
+  - id: docs-assently-ftn
+    kind: official_site
+    url: https://docs.assently.com/coreid/ftn/identification-broker-service/
+    retrieved: 2026-12-13
+    supports: "Assently's own documentation: CoreID is an identification broker for the Finnish Trust Network (Traficom register of strong identification providers, 15.10.2026, lists Assently AB as a broker)"
+  - id: site-hightrust
+    kind: official_site
+    url: https://www.hightrust.id/
+    retrieved: 2026-12-13
+    supports: "Hightrust.id's own site (Megical Oy): calls itself an identification broker accepted into Traficom's register (the register, 15.10.2026, lists www.hightrust.id); the site refuses automated fetches with 403"
+  - id: site-signicat
+    kind: official_site
+    url: https://www.signicat.com/
+    retrieved: 2026-12-13
+    supports: Signicat official site
+  - id: site-ingroupe
+    kind: official_site
+    url: https://ingroupe.com/
+    retrieved: 2026-12-13
+    supports: IN Groupe official site
+  - id: docs-ingroupe-oidc
+    kind: official_site
+    url: https://doc.ingroupe.com/developer/openid-connect
+    retrieved: 2026-12-13
+    supports: "IN Groupe's developer documentation for eIDs: the production OpenID Connect issuer is www.e-ident.nets.eu"
+  - id: site-idura
+    kind: official_site
+    url: https://idura.eu/
+    retrieved: 2026-12-13
+    supports: "Idura official site; links its dashboard and documentation on idura.app"
+  - id: docs-idura-authorize
+    kind: official_site
+    url: https://docs.idura.app/verify/reference/authorization-flows/authorization-code-flow/
+    retrieved: 2026-12-13
+    supports: "Idura's documentation: the authorize endpoint is https://YOUR_SUBDOMAIN.idura.broker/oauth2/authorize"

@@ -17,6 +17,11 @@ identificationSystems:
       - alandsbanken
     brokers:
       - dvv_suomi_fi
+      - signicat.com
+      - ingroupe.com
+      - idura.eu
+      - assently.com
+      - hightrust.id
     relyingParties:
       - vero
       - kela

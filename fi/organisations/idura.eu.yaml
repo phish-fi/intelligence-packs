@@ -1,0 +1,15 @@
+# Long form on purpose: no aliases, so a page that names the broker is not by itself a bank-credential flow.
+organisations:
+  - id: idura.eu
+    name: Idura (formerly Criipto, identification broker)
+    category: identification_broker
+    domains:
+      - domain: idura.eu
+        relationship: owned
+        source: site-idura
+      - domain: idura.app
+        relationship: owned
+        source: site-idura
+      - domain: idura.broker
+        relationship: owned
+        source: docs-idura-authorize

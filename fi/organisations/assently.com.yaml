@@ -1,0 +1,9 @@
+# Long form on purpose: no aliases, so a page that names the broker is not by itself a bank-credential flow.
+organisations:
+  - id: assently.com
+    name: Assently CoreID (identification broker)
+    category: identification_broker
+    domains:
+      - domain: assently.com
+        relationship: owned
+        source: docs-assently-ftn

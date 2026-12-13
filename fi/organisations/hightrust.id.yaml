@@ -1,0 +1,9 @@
+# Long form on purpose: no aliases, so a page that names the broker is not by itself a bank-credential flow.
+organisations:
+  - id: hightrust.id
+    name: Hightrust.id (Megical, identification broker)
+    category: identification_broker
+    domains:
+      - domain: hightrust.id
+        relationship: owned
+        source: site-hightrust

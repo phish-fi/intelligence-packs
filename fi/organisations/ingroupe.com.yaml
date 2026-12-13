@@ -1,0 +1,12 @@
+# Long form on purpose: no aliases, so a page that names the broker is not by itself a bank-credential flow.
+organisations:
+  - id: ingroupe.com
+    name: IN Groupe eIDs (formerly Nets, identification broker)
+    category: identification_broker
+    domains:
+      - domain: ingroupe.com
+        relationship: owned
+        source: site-ingroupe
+      - domain: nets.eu
+        relationship: authorized
+        source: docs-ingroupe-oidc
