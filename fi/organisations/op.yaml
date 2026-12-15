@@ -40,7 +40,7 @@ reportTo:
     localizedNames:
       fi: OP:n huijaushavainnot
       sv: OP:s bedrägerirapporter
-    payload: original_required
+    payload: original_preferred
     acceptsAutomatedReports: true
     threatCategories:
       - phishing

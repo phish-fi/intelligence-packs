@@ -30,7 +30,7 @@ reportTo:
     localizedNames:
       fi: S-Pankin huijaushavainnot
       sv: S-Bankens bedrägerirapporter
-    payload: original_required
+    payload: original_preferred
     acceptsAutomatedReports: true
     threatCategories:
       - phishing

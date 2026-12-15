@@ -41,7 +41,7 @@ reportTo:
     localizedNames:
       fi: Nordean huijaushavainnot
       sv: Nordeas bedrägerirapporter
-    payload: original_required
+    payload: original_preferred
     acceptsAutomatedReports: true
     threatCategories:
       - phishing
