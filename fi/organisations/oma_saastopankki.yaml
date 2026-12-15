@@ -27,7 +27,7 @@ reportTo:
     localizedNames:
       fi: Oma Säästöpankin huijaushavainnot
       sv: Oma Säästöpankkis bedrägerirapporter
-    payload: original_required
+    payload: original_preferred
     acceptsAutomatedReports: true
     threatCategories:
       - phishing
