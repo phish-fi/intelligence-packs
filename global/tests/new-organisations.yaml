@@ -1,0 +1,44 @@
+# Synthetic lures for the organisations added in December 2026. Domains are reserved examples.
+cases:
+  - id: global.case.sms_klarna_verify_fi
+    synthetic: true
+    lang: fi
+    from: "+358000000045"
+    body: "Klarnan ostoksesi on pysäytetty. Vahvista henkilötietosi ja korttisi tiedot 12 tunnin kuluessa: https://klarna-vahvista.example/fi"
+    expect:
+      attributed: { organisation: klarna.com, role: mentioned }
+  - id: global.case.sms_postnord_parcel_fi
+    synthetic: true
+    lang: fi
+    from: "+358000000046"
+    body: "PostNord: pakettisi odottaa toimitusta. Maksa 1,95 EUR toimitusmaksu ja vahvista osoitteesi: https://postnord-paketti.example/fi"
+    expect:
+      attributed: { organisation: postnord.com, role: mentioned }
+  - id: global.case.sms_postnord_parcel_da
+    synthetic: true
+    lang: da
+    from: "+358000000047"
+    body: "PostNord: Din pakke kunne ikke leveres. Bekræft din adresse og betal gebyret her: https://postnord-pakke.example/dk"
+    expect:
+      attributed: { organisation: postnord.com, role: mentioned }
+  - id: global.case.sms_docusign_sign_fi
+    synthetic: true
+    lang: fi
+    from: "+358000000048"
+    body: "DocuSign: sinulle on lähetetty asiakirja, allekirjoita asiakirja 48 tunnin kuluessa: https://docusign-asiakirja.example/sign"
+    expect:
+      attributed: { organisation: docusign.com, role: mentioned }
+  - id: global.case.sms_facebook_adaccount_fi
+    synthetic: true
+    lang: fi
+    from: "+358000000049"
+    body: "Facebook: mainostilisi on jäädytetty käytäntörikkomuksen vuoksi. Meta Business -tukitiimi pyytää vahvistamaan tilin 24 tunnin kuluessa: https://meta-tuki.example/appeal"
+    expect:
+      attributed: { organisation: meta.com, role: mentioned }
+  - id: global.case.sms_instagram_verified_fi
+    synthetic: true
+    lang: fi
+    from: "+358000000050"
+    body: "Instagram-tilisi on vaarassa tulla poistetuksi tekijänoikeusrikkomuksen takia. Hae Meta Verified -tunnusta tai vahvista tili: https://insta-vahvista.example/fi"
+    expect:
+      attributed: { organisation: meta.com, role: mentioned }

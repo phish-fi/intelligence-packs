@@ -1,0 +1,26 @@
+name: LähiTapiola
+category: other
+domains:
+  - domain: lahitapiola.fi
+    evidence: https://www.lahitapiola.fi/henkilo/
+    checked: 2026-12-16
+    says: LähiTapiola's official website for private customers.
+  - domain: lokaltapiola.fi
+    evidence: https://www.lokaltapiola.fi/
+    checked: 2026-12-16
+    says: LokalTapiola's Swedish-name domain, which redirects to the LähiTapiola site.
+aliases:
+  - value: LähiTapiola
+    match: token_stem
+  - value: Lahitapiola
+    match: token_stem
+  - value: Lähi-Tapiola
+    match: token_stem
+  - value: Lahi-Tapiola
+    match: token_stem
+  - value: LokalTapiola
+    match: token_stem
+threatCategories:
+  - payment_fraud
+  - credential_theft.online_banking
+  - personal_data_theft

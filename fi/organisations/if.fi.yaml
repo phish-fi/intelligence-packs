@@ -1,0 +1,24 @@
+name: If Vahinkovakuutus
+category: other
+domains:
+  - domain: if.fi
+    evidence: https://www.if.fi/henkiloasiakkaat
+    checked: 2026-12-16
+    says: If's official Finnish website for private customers, reached from the Finland link in the footer of the group site; the registry record names If Vahinkovakuutusyhtio Oy as holder of the domain.
+  - domain: if-insurance.com
+    evidence: https://www.if-insurance.com/
+    checked: 2026-12-16
+    says: The If group's official website, which links to the Finnish site at if.fi among its country sites.
+aliases:
+  - value: If Vahinkovakuutu
+    match: token_stem
+  - value: If Skadeförsäkring
+    match: token_stem
+  - value: If Skadeforsakring
+    match: token_stem
+  - value: If-vakuutu
+    match: token_stem
+threatCategories:
+  - payment_fraud
+  - credential_theft.online_banking
+  - personal_data_theft

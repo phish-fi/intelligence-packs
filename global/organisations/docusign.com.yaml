@@ -1,0 +1,18 @@
+name: DocuSign
+category: other
+domains:
+  - domain: docusign.com
+    evidence: https://www.docusign.com/
+    checked: 2026-12-16
+    says: DocuSign's official website.
+  - domain: docusign.net
+    evidence: https://www.docusign.com/safety/fraud-resources
+    checked: 2026-12-16
+    says: DocuSign's fraud resources page states that envelope email notifications are always sent from the docusign.net domain; its safety alerts page says official notifications come only from docusign.com or docusign.net.
+aliases:
+  - value: DocuSign
+    match: token_stem
+  - Docu Sign
+threatCategories:
+  - credential_theft.email_account
+  - malware_delivery

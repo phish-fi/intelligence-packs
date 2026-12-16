@@ -1,0 +1,31 @@
+name: Meta Platforms
+category: other
+domains:
+  - domain: meta.com
+    evidence: https://www.meta.com/
+    checked: 2026-12-16
+    says: Meta's official website.
+  - domain: facebook.com
+    evidence: https://www.facebook.com/
+    checked: 2026-12-16
+    says: Facebook's official website.
+  - domain: instagram.com
+    evidence: https://www.instagram.com/
+    checked: 2026-12-16
+    says: Instagram's official website.
+aliases:
+  # Low until Meta's own mail domains are listed: a genuine "Facebook" sender would otherwise read as impersonation.
+  - value: Facebook
+    match: token_stem
+    weight: low
+  - value: Instagram
+    match: token_stem
+    weight: low
+  - Meta Business
+  - Meta Business Suite
+  - Meta Verified
+  - Meta AI
+  - Meta Support
+threatCategories:
+  - credential_theft
+  - personal_data_theft

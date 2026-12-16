@@ -1,0 +1,38 @@
+# Synthetic Finnish smishing lures for the organisations added in December 2026.
+# Each uses an inflected form so the stem alias is exercised. Domains are reserved examples.
+cases:
+  - id: fi.case.sms_oikeusrekisterikeskus_fine
+    synthetic: true
+    lang: fi
+    from: "+358000000041"
+    body: "Oikeusrekisterikeskuksen ilmoitus: Sinulle on rekisteröity maksamaton liikennevirhemaksu, asianumero 2026-48213. Maksa 54 euroa vuorokauden kuluessa, muuten asia siirtyy ulosottoon: https://ovl-maksu.example/asia"
+    expect:
+      attributed: { organisation: oikeusrekisterikeskus.fi, role: mentioned }
+  - id: fi.case.sms_oikeusrekisterikeskus_enforcement
+    synthetic: true
+    lang: fi
+    from: "+358000000042"
+    body: "Oikeusrekisterikeskukselta: lopullinen maksumuistutus, asianumero 2026-77120. Vahvista henkilötietosi ja maksa sakko: https://sakko-tarkista.example/fi"
+    expect:
+      attributed: { organisation: oikeusrekisterikeskus.fi, role: mentioned }
+  - id: fi.case.sms_lahitapiola_refund
+    synthetic: true
+    lang: fi
+    from: "+358000000043"
+    body: "LähiTapiolan vakuutusmaksu on palautettavissa 128,40 EUR. Vahvista tilinumerosi ja pankkitunnuksesi 24 tunnin kuluessa: https://lt-palautus.example/fi"
+    expect:
+      attributed: { organisation: lahitapiola.fi, role: mentioned }
+  - id: fi.case.sms_lahitapiola_unpaid
+    synthetic: true
+    lang: fi
+    from: "+358000000044"
+    body: "Lähi-Tapiolan vakuutuksesi päättyy, koska maksu on jäänyt suorittamatta. Maksa laskusi: https://lahi-lasku.example/pay"
+    expect:
+      attributed: { organisation: lahitapiola.fi, role: mentioned }
+  - id: fi.case.sms_if_payment
+    synthetic: true
+    lang: fi
+    from: "+358000000051"
+    body: "If Vahinkovakuutuksen vakuutusmaksu on erääntynyt. Maksa 86,20 EUR heti, muuten vakuutuksesi päättyy: https://if-lasku.example/fi"
+    expect:
+      attributed: { organisation: if.fi, role: mentioned }

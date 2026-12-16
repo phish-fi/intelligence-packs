@@ -1,0 +1,14 @@
+name: Klarna
+category: payment_provider
+domains:
+  - domain: klarna.com
+    evidence: https://www.klarna.com/fi/
+    checked: 2026-12-16
+    says: Klarna's official website (Finnish edition).
+aliases:
+  - value: Klarna
+    match: token_stem
+threatCategories:
+  - payment_card_theft
+  - credential_theft
+  - personal_data_theft

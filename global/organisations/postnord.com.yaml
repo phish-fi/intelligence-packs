@@ -1,0 +1,29 @@
+name: PostNord
+category: logistics
+domains:
+  - domain: postnord.com
+    evidence: https://www.postnord.com/
+    checked: 2026-12-16
+    says: PostNord's official group website.
+  - domain: postnord.se
+    evidence: https://www.postnord.se/
+    checked: 2026-12-16
+    says: PostNord's official Swedish website.
+  - domain: postnord.dk
+    evidence: https://www.postnord.dk/
+    checked: 2026-12-16
+    says: PostNord's official Danish website.
+  - domain: postnord.no
+    evidence: https://www.postnord.no/
+    checked: 2026-12-16
+    says: PostNord's official Norwegian website.
+  - domain: postnord.fi
+    evidence: https://www.postnord.fi/
+    checked: 2026-12-16
+    says: PostNord's official Finnish website.
+aliases:
+  - value: PostNord
+    match: token_stem
+threatCategories:
+  - payment_card_theft
+  - personal_data_theft
