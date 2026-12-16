@@ -34,9 +34,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 ));
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-// ../sc-gateway/node_modules/tldts/dist/cjs/index.js
+// ../wt-gw-392/node_modules/tldts/dist/cjs/index.js
 var require_cjs = __commonJS({
-  "../sc-gateway/node_modules/tldts/dist/cjs/index.js"(exports2) {
+  "../wt-gw-392/node_modules/tldts/dist/cjs/index.js"(exports2) {
     "use strict";
     function shareSameDomainSuffix(hostname3, vhost) {
       if (hostname3.endsWith(vhost)) {
@@ -820,9 +820,9 @@ var require_cjs = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/nodes/identity.js
+// ../wt-gw-392/node_modules/yaml/dist/nodes/identity.js
 var require_identity = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/nodes/identity.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/nodes/identity.js"(exports2) {
     "use strict";
     var ALIAS = /* @__PURE__ */ Symbol.for("yaml.alias");
     var DOC = /* @__PURE__ */ Symbol.for("yaml.document");
@@ -877,9 +877,9 @@ var require_identity = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/visit.js
+// ../wt-gw-392/node_modules/yaml/dist/visit.js
 var require_visit = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/visit.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/visit.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var BREAK = /* @__PURE__ */ Symbol("break visit");
@@ -1035,9 +1035,9 @@ var require_visit = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/doc/directives.js
+// ../wt-gw-392/node_modules/yaml/dist/doc/directives.js
 var require_directives = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/doc/directives.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/doc/directives.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var visit2 = require_visit();
@@ -1206,9 +1206,9 @@ var require_directives = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/doc/anchors.js
+// ../wt-gw-392/node_modules/yaml/dist/doc/anchors.js
 var require_anchors = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/doc/anchors.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/doc/anchors.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var visit2 = require_visit();
@@ -1276,9 +1276,9 @@ var require_anchors = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/doc/applyReviver.js
+// ../wt-gw-392/node_modules/yaml/dist/doc/applyReviver.js
 var require_applyReviver = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/doc/applyReviver.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/doc/applyReviver.js"(exports2) {
     "use strict";
     function applyReviver(reviver, obj, key, val) {
       if (val && typeof val === "object") {
@@ -1326,9 +1326,9 @@ var require_applyReviver = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/nodes/toJS.js
+// ../wt-gw-392/node_modules/yaml/dist/nodes/toJS.js
 var require_toJS = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/nodes/toJS.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/nodes/toJS.js"(exports2) {
     "use strict";
     var identity = require_identity();
     function toJS(value, arg, ctx) {
@@ -1356,9 +1356,9 @@ var require_toJS = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/nodes/Node.js
+// ../wt-gw-392/node_modules/yaml/dist/nodes/Node.js
 var require_Node = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/nodes/Node.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/nodes/Node.js"(exports2) {
     "use strict";
     var applyReviver = require_applyReviver();
     var identity = require_identity();
@@ -1397,9 +1397,9 @@ var require_Node = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/nodes/Alias.js
+// ../wt-gw-392/node_modules/yaml/dist/nodes/Alias.js
 var require_Alias = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/nodes/Alias.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/nodes/Alias.js"(exports2) {
     "use strict";
     var anchors = require_anchors();
     var visit2 = require_visit();
@@ -1515,9 +1515,9 @@ var require_Alias = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/nodes/Scalar.js
+// ../wt-gw-392/node_modules/yaml/dist/nodes/Scalar.js
 var require_Scalar = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/nodes/Scalar.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/nodes/Scalar.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Node = require_Node();
@@ -1545,9 +1545,9 @@ var require_Scalar = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/doc/createNode.js
+// ../wt-gw-392/node_modules/yaml/dist/doc/createNode.js
 var require_createNode = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/doc/createNode.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/doc/createNode.js"(exports2) {
     "use strict";
     var Alias = require_Alias();
     var identity = require_identity();
@@ -1620,9 +1620,9 @@ var require_createNode = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/nodes/Collection.js
+// ../wt-gw-392/node_modules/yaml/dist/nodes/Collection.js
 var require_Collection = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/nodes/Collection.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/nodes/Collection.js"(exports2) {
     "use strict";
     var createNode = require_createNode();
     var identity = require_identity();
@@ -1763,9 +1763,9 @@ var require_Collection = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/stringify/stringifyComment.js
+// ../wt-gw-392/node_modules/yaml/dist/stringify/stringifyComment.js
 var require_stringifyComment = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/stringify/stringifyComment.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/stringify/stringifyComment.js"(exports2) {
     "use strict";
     var stringifyComment = (str) => str.replace(/^(?!$)(?: $)?/gm, "#");
     function indentComment(comment, indent) {
@@ -1780,9 +1780,9 @@ var require_stringifyComment = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/stringify/foldFlowLines.js
+// ../wt-gw-392/node_modules/yaml/dist/stringify/foldFlowLines.js
 var require_foldFlowLines = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/stringify/foldFlowLines.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/stringify/foldFlowLines.js"(exports2) {
     "use strict";
     var FOLD_FLOW = "flow";
     var FOLD_BLOCK = "block";
@@ -1916,9 +1916,9 @@ ${indent}${text3.slice(fold + 1, end2)}`;
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/stringify/stringifyString.js
+// ../wt-gw-392/node_modules/yaml/dist/stringify/stringifyString.js
 var require_stringifyString = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/stringify/stringifyString.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/stringify/stringifyString.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var foldFlowLines = require_foldFlowLines();
@@ -2199,9 +2199,9 @@ ${indent}`);
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/stringify/stringify.js
+// ../wt-gw-392/node_modules/yaml/dist/stringify/stringify.js
 var require_stringify = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/stringify/stringify.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/stringify/stringify.js"(exports2) {
     "use strict";
     var anchors = require_anchors();
     var identity = require_identity();
@@ -2323,9 +2323,9 @@ ${ctx.indent}${str}`;
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/stringify/stringifyPair.js
+// ../wt-gw-392/node_modules/yaml/dist/stringify/stringifyPair.js
 var require_stringifyPair = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/stringify/stringifyPair.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/stringify/stringifyPair.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Scalar = require_Scalar();
@@ -2456,9 +2456,9 @@ ${ctx.indent}`;
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/log.js
+// ../wt-gw-392/node_modules/yaml/dist/log.js
 var require_log = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/log.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/log.js"(exports2) {
     "use strict";
     var node_process = require("process");
     function debug(logLevel, ...messages) {
@@ -2478,9 +2478,9 @@ var require_log = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/merge.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/merge.js
 var require_merge = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/merge.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/merge.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Scalar = require_Scalar();
@@ -2538,9 +2538,9 @@ var require_merge = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/nodes/addPairToJSMap.js
+// ../wt-gw-392/node_modules/yaml/dist/nodes/addPairToJSMap.js
 var require_addPairToJSMap = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/nodes/addPairToJSMap.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/nodes/addPairToJSMap.js"(exports2) {
     "use strict";
     var log = require_log();
     var merge2 = require_merge();
@@ -2602,9 +2602,9 @@ var require_addPairToJSMap = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/nodes/Pair.js
+// ../wt-gw-392/node_modules/yaml/dist/nodes/Pair.js
 var require_Pair = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/nodes/Pair.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/nodes/Pair.js"(exports2) {
     "use strict";
     var createNode = require_createNode();
     var stringifyPair = require_stringifyPair();
@@ -2642,9 +2642,9 @@ var require_Pair = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/stringify/stringifyCollection.js
+// ../wt-gw-392/node_modules/yaml/dist/stringify/stringifyCollection.js
 var require_stringifyCollection = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/stringify/stringifyCollection.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/stringify/stringifyCollection.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var stringify = require_stringify();
@@ -2793,9 +2793,9 @@ ${indent}${end}`;
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/nodes/YAMLMap.js
+// ../wt-gw-392/node_modules/yaml/dist/nodes/YAMLMap.js
 var require_YAMLMap = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/nodes/YAMLMap.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/nodes/YAMLMap.js"(exports2) {
     "use strict";
     var stringifyCollection = require_stringifyCollection();
     var addPairToJSMap = require_addPairToJSMap();
@@ -2937,9 +2937,9 @@ var require_YAMLMap = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/common/map.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/common/map.js
 var require_map = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/common/map.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/common/map.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var YAMLMap = require_YAMLMap();
@@ -2959,9 +2959,9 @@ var require_map = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/nodes/YAMLSeq.js
+// ../wt-gw-392/node_modules/yaml/dist/nodes/YAMLSeq.js
 var require_YAMLSeq = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/nodes/YAMLSeq.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/nodes/YAMLSeq.js"(exports2) {
     "use strict";
     var createNode = require_createNode();
     var stringifyCollection = require_stringifyCollection();
@@ -3075,9 +3075,9 @@ var require_YAMLSeq = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/common/seq.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/common/seq.js
 var require_seq = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/common/seq.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/common/seq.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var YAMLSeq = require_YAMLSeq();
@@ -3097,9 +3097,9 @@ var require_seq = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/common/string.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/common/string.js
 var require_string = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/common/string.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/common/string.js"(exports2) {
     "use strict";
     var stringifyString = require_stringifyString();
     var string4 = {
@@ -3116,9 +3116,9 @@ var require_string = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/common/null.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/common/null.js
 var require_null = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/common/null.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/common/null.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var nullTag = {
@@ -3134,9 +3134,9 @@ var require_null = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/core/bool.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/core/bool.js
 var require_bool = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/core/bool.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/core/bool.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var boolTag = {
@@ -3158,9 +3158,9 @@ var require_bool = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/stringify/stringifyNumber.js
+// ../wt-gw-392/node_modules/yaml/dist/stringify/stringifyNumber.js
 var require_stringifyNumber = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/stringify/stringifyNumber.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/stringify/stringifyNumber.js"(exports2) {
     "use strict";
     function stringifyNumber({ format, minFractionDigits, tag, value }) {
       if (typeof value === "bigint")
@@ -3185,9 +3185,9 @@ var require_stringifyNumber = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/core/float.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/core/float.js
 var require_float = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/core/float.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/core/float.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var stringifyNumber = require_stringifyNumber();
@@ -3231,9 +3231,9 @@ var require_float = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/core/int.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/core/int.js
 var require_int = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/core/int.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/core/int.js"(exports2) {
     "use strict";
     var stringifyNumber = require_stringifyNumber();
     var intIdentify = (value) => typeof value === "bigint" || Number.isInteger(value);
@@ -3276,9 +3276,9 @@ var require_int = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/core/schema.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/core/schema.js
 var require_schema = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/core/schema.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/core/schema.js"(exports2) {
     "use strict";
     var map2 = require_map();
     var _null4 = require_null();
@@ -3304,9 +3304,9 @@ var require_schema = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/json/schema.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/json/schema.js
 var require_schema2 = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/json/schema.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/json/schema.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var map2 = require_map();
@@ -3371,9 +3371,9 @@ var require_schema2 = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/binary.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/binary.js
 var require_binary = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/binary.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/binary.js"(exports2) {
     "use strict";
     var node_buffer = require("buffer");
     var Scalar = require_Scalar();
@@ -3437,9 +3437,9 @@ var require_binary = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/pairs.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/pairs.js
 var require_pairs = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/pairs.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/pairs.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Pair = require_Pair();
@@ -3515,9 +3515,9 @@ ${cn.comment}` : item.comment;
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/omap.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/omap.js
 var require_omap = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/omap.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/omap.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var toJS = require_toJS();
@@ -3593,9 +3593,9 @@ var require_omap = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/bool.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/bool.js
 var require_bool2 = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/bool.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/bool.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     function boolStringify({ value, source }, ctx) {
@@ -3625,9 +3625,9 @@ var require_bool2 = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/float.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/float.js
 var require_float2 = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/float.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/float.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var stringifyNumber = require_stringifyNumber();
@@ -3674,9 +3674,9 @@ var require_float2 = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/int.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/int.js
 var require_int2 = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/int.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/int.js"(exports2) {
     "use strict";
     var stringifyNumber = require_stringifyNumber();
     var intIdentify = (value) => typeof value === "bigint" || Number.isInteger(value);
@@ -3753,9 +3753,9 @@ var require_int2 = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/set.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/set.js
 var require_set = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/set.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/set.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Pair = require_Pair();
@@ -3842,9 +3842,9 @@ var require_set = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/timestamp.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/timestamp.js
 var require_timestamp = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/timestamp.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/timestamp.js"(exports2) {
     "use strict";
     var stringifyNumber = require_stringifyNumber();
     function parseSexagesimal(str, asBigInt) {
@@ -3930,9 +3930,9 @@ var require_timestamp = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/schema.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/schema.js
 var require_schema3 = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/yaml-1.1/schema.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/yaml-1.1/schema.js"(exports2) {
     "use strict";
     var map2 = require_map();
     var _null4 = require_null();
@@ -3974,9 +3974,9 @@ var require_schema3 = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/tags.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/tags.js
 var require_tags = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/tags.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/tags.js"(exports2) {
     "use strict";
     var map2 = require_map();
     var _null4 = require_null();
@@ -4068,9 +4068,9 @@ var require_tags = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/schema/Schema.js
+// ../wt-gw-392/node_modules/yaml/dist/schema/Schema.js
 var require_Schema = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/schema/Schema.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/schema/Schema.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var map2 = require_map();
@@ -4100,9 +4100,9 @@ var require_Schema = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/stringify/stringifyDocument.js
+// ../wt-gw-392/node_modules/yaml/dist/stringify/stringifyDocument.js
 var require_stringifyDocument = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/stringify/stringifyDocument.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/stringify/stringifyDocument.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var stringify = require_stringify();
@@ -4180,9 +4180,9 @@ var require_stringifyDocument = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/doc/Document.js
+// ../wt-gw-392/node_modules/yaml/dist/doc/Document.js
 var require_Document = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/doc/Document.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/doc/Document.js"(exports2) {
     "use strict";
     var Alias = require_Alias();
     var Collection = require_Collection();
@@ -4489,9 +4489,9 @@ var require_Document = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/errors.js
+// ../wt-gw-392/node_modules/yaml/dist/errors.js
 var require_errors = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/errors.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/errors.js"(exports2) {
     "use strict";
     var YAMLError = class extends Error {
       constructor(name, pos, code, message) {
@@ -4554,9 +4554,9 @@ ${pointer}
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/resolve-props.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/resolve-props.js
 var require_resolve_props = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/resolve-props.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/resolve-props.js"(exports2) {
     "use strict";
     function resolveProps(tokens, { flow, indicator, next, offset, onError, parentIndent, startOnNewline }) {
       let spaceBefore = false;
@@ -4688,9 +4688,9 @@ var require_resolve_props = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/util-contains-newline.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/util-contains-newline.js
 var require_util_contains_newline = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/util-contains-newline.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/util-contains-newline.js"(exports2) {
     "use strict";
     function containsNewline(key) {
       if (!key)
@@ -4730,9 +4730,9 @@ var require_util_contains_newline = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/util-flow-indent-check.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/util-flow-indent-check.js
 var require_util_flow_indent_check = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/util-flow-indent-check.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/util-flow-indent-check.js"(exports2) {
     "use strict";
     var utilContainsNewline = require_util_contains_newline();
     function flowIndentCheck(indent, fc, onError) {
@@ -4748,9 +4748,9 @@ var require_util_flow_indent_check = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/util-map-includes.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/util-map-includes.js
 var require_util_map_includes = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/util-map-includes.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/util-map-includes.js"(exports2) {
     "use strict";
     var identity = require_identity();
     function mapIncludes(ctx, items, search) {
@@ -4764,9 +4764,9 @@ var require_util_map_includes = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/resolve-block-map.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/resolve-block-map.js
 var require_resolve_block_map = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/resolve-block-map.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/resolve-block-map.js"(exports2) {
     "use strict";
     var Pair = require_Pair();
     var YAMLMap = require_YAMLMap();
@@ -4872,9 +4872,9 @@ var require_resolve_block_map = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/resolve-block-seq.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/resolve-block-seq.js
 var require_resolve_block_seq = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/resolve-block-seq.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/resolve-block-seq.js"(exports2) {
     "use strict";
     var YAMLSeq = require_YAMLSeq();
     var resolveProps = require_resolve_props();
@@ -4923,9 +4923,9 @@ var require_resolve_block_seq = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/resolve-end.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/resolve-end.js
 var require_resolve_end = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/resolve-end.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/resolve-end.js"(exports2) {
     "use strict";
     function resolveEnd(end, offset, reqSpace, onError) {
       let comment = "";
@@ -4966,9 +4966,9 @@ var require_resolve_end = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/resolve-flow-collection.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/resolve-flow-collection.js
 var require_resolve_flow_collection = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/resolve-flow-collection.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/resolve-flow-collection.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Pair = require_Pair();
@@ -5160,9 +5160,9 @@ var require_resolve_flow_collection = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/compose-collection.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/compose-collection.js
 var require_compose_collection = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/compose-collection.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/compose-collection.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Scalar = require_Scalar();
@@ -5225,9 +5225,9 @@ var require_compose_collection = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/resolve-block-scalar.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/resolve-block-scalar.js
 var require_resolve_block_scalar = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/resolve-block-scalar.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/resolve-block-scalar.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     function resolveBlockScalar(ctx, scalar, onError) {
@@ -5408,9 +5408,9 @@ var require_resolve_block_scalar = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/resolve-flow-scalar.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/resolve-flow-scalar.js
 var require_resolve_flow_scalar = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/resolve-flow-scalar.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/resolve-flow-scalar.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var resolveEnd = require_resolve_end();
@@ -5629,9 +5629,9 @@ var require_resolve_flow_scalar = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/compose-scalar.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/compose-scalar.js
 var require_compose_scalar = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/compose-scalar.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/compose-scalar.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Scalar = require_Scalar();
@@ -5710,9 +5710,9 @@ var require_compose_scalar = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/util-empty-scalar-position.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/util-empty-scalar-position.js
 var require_util_empty_scalar_position = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/util-empty-scalar-position.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/util-empty-scalar-position.js"(exports2) {
     "use strict";
     function emptyScalarPosition(offset, before, pos) {
       if (before) {
@@ -5740,9 +5740,9 @@ var require_util_empty_scalar_position = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/compose-node.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/compose-node.js
 var require_compose_node = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/compose-node.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/compose-node.js"(exports2) {
     "use strict";
     var Alias = require_Alias();
     var identity = require_identity();
@@ -5846,9 +5846,9 @@ var require_compose_node = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/compose-doc.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/compose-doc.js
 var require_compose_doc = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/compose-doc.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/compose-doc.js"(exports2) {
     "use strict";
     var Document = require_Document();
     var composeNode = require_compose_node();
@@ -5889,9 +5889,9 @@ var require_compose_doc = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/compose/composer.js
+// ../wt-gw-392/node_modules/yaml/dist/compose/composer.js
 var require_composer = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/compose/composer.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/compose/composer.js"(exports2) {
     "use strict";
     var node_process = require("process");
     var directives = require_directives();
@@ -6097,9 +6097,9 @@ ${end.comment}` : end.comment;
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/parse/cst-scalar.js
+// ../wt-gw-392/node_modules/yaml/dist/parse/cst-scalar.js
 var require_cst_scalar = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/parse/cst-scalar.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/parse/cst-scalar.js"(exports2) {
     "use strict";
     var resolveBlockScalar = require_resolve_block_scalar();
     var resolveFlowScalar = require_resolve_flow_scalar();
@@ -6282,9 +6282,9 @@ var require_cst_scalar = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/parse/cst-stringify.js
+// ../wt-gw-392/node_modules/yaml/dist/parse/cst-stringify.js
 var require_cst_stringify = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/parse/cst-stringify.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/parse/cst-stringify.js"(exports2) {
     "use strict";
     var stringify = (cst) => "type" in cst ? stringifyToken(cst) : stringifyItem(cst);
     function stringifyToken(token) {
@@ -6343,9 +6343,9 @@ var require_cst_stringify = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/parse/cst-visit.js
+// ../wt-gw-392/node_modules/yaml/dist/parse/cst-visit.js
 var require_cst_visit = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/parse/cst-visit.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/parse/cst-visit.js"(exports2) {
     "use strict";
     var BREAK = /* @__PURE__ */ Symbol("break visit");
     var SKIP = /* @__PURE__ */ Symbol("skip children");
@@ -6405,9 +6405,9 @@ var require_cst_visit = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/parse/cst.js
+// ../wt-gw-392/node_modules/yaml/dist/parse/cst.js
 var require_cst = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/parse/cst.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/parse/cst.js"(exports2) {
     "use strict";
     var cstScalar = require_cst_scalar();
     var cstStringify = require_cst_stringify();
@@ -6507,9 +6507,9 @@ var require_cst = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/parse/lexer.js
+// ../wt-gw-392/node_modules/yaml/dist/parse/lexer.js
 var require_lexer = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/parse/lexer.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/parse/lexer.js"(exports2) {
     "use strict";
     var cst = require_cst();
     function isEmpty(ch) {
@@ -7096,9 +7096,9 @@ var require_lexer = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/parse/line-counter.js
+// ../wt-gw-392/node_modules/yaml/dist/parse/line-counter.js
 var require_line_counter = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/parse/line-counter.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/parse/line-counter.js"(exports2) {
     "use strict";
     var LineCounter2 = class {
       constructor() {
@@ -7127,9 +7127,9 @@ var require_line_counter = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/parse/parser.js
+// ../wt-gw-392/node_modules/yaml/dist/parse/parser.js
 var require_parser = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/parse/parser.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/parse/parser.js"(exports2) {
     "use strict";
     var node_process = require("process");
     var cst = require_cst();
@@ -8001,9 +8001,9 @@ var require_parser = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/public-api.js
+// ../wt-gw-392/node_modules/yaml/dist/public-api.js
 var require_public_api = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/public-api.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/public-api.js"(exports2) {
     "use strict";
     var composer = require_composer();
     var Document = require_Document();
@@ -8098,9 +8098,9 @@ var require_public_api = __commonJS({
   }
 });
 
-// ../sc-gateway/node_modules/yaml/dist/index.js
+// ../wt-gw-392/node_modules/yaml/dist/index.js
 var require_dist = __commonJS({
-  "../sc-gateway/node_modules/yaml/dist/index.js"(exports2) {
+  "../wt-gw-392/node_modules/yaml/dist/index.js"(exports2) {
     "use strict";
     var composer = require_composer();
     var Document = require_Document();
@@ -8150,7 +8150,7 @@ var require_dist = __commonJS({
   }
 });
 
-// ../sc-gateway/.worktrees/simple-org/scripts/packs-contribution-check.ts
+// ../wt-gw-392/scripts/packs-contribution-check.ts
 var packs_contribution_check_exports = {};
 __export(packs_contribution_check_exports, {
   readTree: () => readTree
@@ -8159,11 +8159,11 @@ module.exports = __toCommonJS(packs_contribution_check_exports);
 var import_node_fs = require("node:fs");
 var import_node_path2 = require("node:path");
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/contribution.ts
+// ../wt-gw-392/src/packs/v2/contribution.ts
 var import_tldts2 = __toESM(require_cjs());
 var import_yaml3 = __toESM(require_dist());
 
-// ../sc-gateway/node_modules/zod/v4/classic/external.js
+// ../wt-gw-392/node_modules/zod/v4/classic/external.js
 var external_exports = {};
 __export(external_exports, {
   $brand: () => $brand,
@@ -8426,7 +8426,7 @@ __export(external_exports, {
   xor: () => xor
 });
 
-// ../sc-gateway/node_modules/zod/v4/core/index.js
+// ../wt-gw-392/node_modules/zod/v4/core/index.js
 var core_exports2 = {};
 __export(core_exports2, {
   $ZodAny: () => $ZodAny,
@@ -8743,7 +8743,7 @@ __export(core_exports2, {
   withParser: () => withParser
 });
 
-// ../sc-gateway/node_modules/zod/v4/core/util.js
+// ../wt-gw-392/node_modules/zod/v4/core/util.js
 var util_exports = {};
 __export(util_exports, {
   BIGINT_FORMAT_RANGES: () => BIGINT_FORMAT_RANGES,
@@ -9599,7 +9599,7 @@ function constantCatch(value) {
   return fn;
 }
 
-// ../sc-gateway/node_modules/zod/v4/core/core.js
+// ../wt-gw-392/node_modules/zod/v4/core/core.js
 var _a;
 var NEVER = /* @__PURE__ */ Object.freeze({
   status: "aborted"
@@ -9721,7 +9721,7 @@ function config(newConfig) {
   return globalConfig;
 }
 
-// ../sc-gateway/node_modules/zod/v4/core/errors.js
+// ../wt-gw-392/node_modules/zod/v4/core/errors.js
 function _getMessage() {
   const internals = this._zod;
   internals.message ?? (internals.message = JSON.stringify(internals.def, jsonStringifyReplacer, 2));
@@ -9913,7 +9913,7 @@ function prettifyError(error62) {
   return lines.join("\n");
 }
 
-// ../sc-gateway/node_modules/zod/v4/core/parse.js
+// ../wt-gw-392/node_modules/zod/v4/core/parse.js
 function finalizeParams(callee, params) {
   return { callee: params?.callee ?? callee, Err: params?.Err };
 }
@@ -10073,7 +10073,7 @@ var _safeDecodeAsync = (_Err) => async (schema, value, _ctx) => {
 };
 var safeDecodeAsync = /* @__PURE__ */ _safeDecodeAsync($ZodRealError);
 
-// ../sc-gateway/node_modules/zod/v4/core/regexes.js
+// ../wt-gw-392/node_modules/zod/v4/core/regexes.js
 var regexes_exports = {};
 __export(regexes_exports, {
   anyString: () => anyString,
@@ -10245,7 +10245,7 @@ var sha512_hex = /^[0-9a-fA-F]{128}$/;
 var sha512_base64 = /* @__PURE__ */ fixedBase64(86, "==");
 var sha512_base64url = /* @__PURE__ */ fixedBase64url(86);
 
-// ../sc-gateway/node_modules/zod/v4/core/checks.js
+// ../wt-gw-392/node_modules/zod/v4/core/checks.js
 var $ZodCheck = /* @__PURE__ */ $constructor("$ZodCheck", (inst, def) => {
   var _a3;
   inst._zod ?? (inst._zod = {});
@@ -10721,7 +10721,7 @@ var $ZodCheckOverwrite = /* @__PURE__ */ $constructor("$ZodCheckOverwrite", (ins
   };
 });
 
-// ../sc-gateway/node_modules/zod/v4/core/doc.js
+// ../wt-gw-392/node_modules/zod/v4/core/doc.js
 var Doc = class {
   constructor(args = [], closed = {}) {
     this.content = [];
@@ -10762,14 +10762,14 @@ ${content.join("\n")}
   }
 };
 
-// ../sc-gateway/node_modules/zod/v4/core/versions.js
+// ../wt-gw-392/node_modules/zod/v4/core/versions.js
 var version = {
   major: 4,
   minor: 6,
   patch: 7
 };
 
-// ../sc-gateway/node_modules/zod/v4/core/schemas.js
+// ../wt-gw-392/node_modules/zod/v4/core/schemas.js
 var $ZodType = /* @__PURE__ */ $constructor("$ZodType", (inst, def) => {
   var _a3;
   inst ?? (inst = {});
@@ -13211,7 +13211,7 @@ function handleRefineResult(result, payload, input2, inst) {
   }
 }
 
-// ../sc-gateway/node_modules/zod/v4/core/memoizer.js
+// ../wt-gw-392/node_modules/zod/v4/core/memoizer.js
 var $ZodCyclicError = class extends Error {
   constructor() {
     super(`Cannot parse a reference cycle that closes through a transform`);
@@ -13488,7 +13488,7 @@ function isBackEdge(ctx, value) {
   return backEdges !== void 0 && isRef(value) && backEdges.has(value);
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/index.js
+// ../wt-gw-392/node_modules/zod/v4/locales/index.js
 var locales_exports = {};
 __export(locales_exports, {
   ar: () => ar_default,
@@ -13556,7 +13556,7 @@ __export(locales_exports, {
   zhTW: () => zh_TW_default
 });
 
-// ../sc-gateway/node_modules/zod/v4/locales/ar.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ar.js
 var error = () => {
   const Sizable = {
     string: { unit: "\u062D\u0631\u0641", verb: "\u0623\u0646 \u064A\u062D\u0648\u064A" },
@@ -13668,7 +13668,7 @@ function ar_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/az.js
+// ../wt-gw-392/node_modules/zod/v4/locales/az.js
 var error2 = () => {
   const Sizable = {
     string: { unit: "simvol", verb: "olmal\u0131d\u0131r" },
@@ -13779,7 +13779,7 @@ function az_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/be.js
+// ../wt-gw-392/node_modules/zod/v4/locales/be.js
 function getBelarusianPlural(count, one, few, many) {
   const absCount = Math.abs(count);
   const lastDigit = absCount % 10;
@@ -13948,7 +13948,7 @@ function be_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/bg.js
+// ../wt-gw-392/node_modules/zod/v4/locales/bg.js
 var error4 = () => {
   const Sizable = {
     string: { unit: "\u0441\u0438\u043C\u0432\u043E\u043B\u0430", verb: "\u0434\u0430 \u0441\u044A\u0434\u044A\u0440\u0436\u0430" },
@@ -14074,7 +14074,7 @@ function bg_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/bn.js
+// ../wt-gw-392/node_modules/zod/v4/locales/bn.js
 var error5 = () => {
   const Sizable = {
     string: { unit: "\u0985\u0995\u09CD\u09B7\u09B0", verb: "\u09A5\u09BE\u0995\u09A4\u09C7 \u09B9\u09AC\u09C7" },
@@ -14188,7 +14188,7 @@ function bn_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ca.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ca.js
 var error6 = () => {
   const Sizable = {
     string: { unit: "car\xE0cters", verb: "contenir" },
@@ -14302,7 +14302,7 @@ function ca_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ckb.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ckb.js
 var error7 = () => {
   const Sizable = {
     string: { unit: "\u067E\u06CC\u062A", verb: "\u0628\u06CE\u062A" },
@@ -14435,7 +14435,7 @@ function ckb_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/cs.js
+// ../wt-gw-392/node_modules/zod/v4/locales/cs.js
 var error8 = () => {
   const Sizable = {
     string: { unit: "znak\u016F", verb: "m\xEDt" },
@@ -14552,7 +14552,7 @@ function cs_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/da.js
+// ../wt-gw-392/node_modules/zod/v4/locales/da.js
 var error9 = () => {
   const Sizable = {
     string: { unit: "tegn", verb: "havde" },
@@ -14673,7 +14673,7 @@ function da_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/de.js
+// ../wt-gw-392/node_modules/zod/v4/locales/de.js
 var error10 = () => {
   const Sizable = {
     string: { unit: "Zeichen", verb: "zu haben" },
@@ -14787,7 +14787,7 @@ function de_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/el.js
+// ../wt-gw-392/node_modules/zod/v4/locales/el.js
 var error11 = () => {
   const Sizable = {
     string: { unit: "\u03C7\u03B1\u03C1\u03B1\u03BA\u03C4\u03AE\u03C1\u03B5\u03C2", verb: "\u03BD\u03B1 \u03AD\u03C7\u03B5\u03B9" },
@@ -14900,7 +14900,7 @@ function el_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/en.js
+// ../wt-gw-392/node_modules/zod/v4/locales/en.js
 var error12 = () => {
   const Sizable = {
     string: { unit: "characters", verb: "to have" },
@@ -15025,7 +15025,7 @@ function en_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/eo.js
+// ../wt-gw-392/node_modules/zod/v4/locales/eo.js
 var error13 = () => {
   const Sizable = {
     string: { unit: "karaktrojn", verb: "havi" },
@@ -15140,7 +15140,7 @@ function eo_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/es.js
+// ../wt-gw-392/node_modules/zod/v4/locales/es.js
 var error14 = () => {
   const Sizable = {
     string: { unit: "caracteres", verb: "tener" },
@@ -15277,7 +15277,7 @@ function es_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/fa.js
+// ../wt-gw-392/node_modules/zod/v4/locales/fa.js
 var error15 = () => {
   const Sizable = {
     string: { unit: "\u06A9\u0627\u0631\u0627\u06A9\u062A\u0631", verb: "\u062F\u0627\u0634\u062A\u0647 \u0628\u0627\u0634\u062F" },
@@ -15397,7 +15397,7 @@ function fa_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/fi.js
+// ../wt-gw-392/node_modules/zod/v4/locales/fi.js
 var error16 = () => {
   const Sizable = {
     string: { unit: "merkki\xE4", subject: "merkkijonon" },
@@ -15515,7 +15515,7 @@ function fi_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/fr.js
+// ../wt-gw-392/node_modules/zod/v4/locales/fr.js
 var error17 = () => {
   const Sizable = {
     string: { unit: "caract\xE8res", verb: "avoir" },
@@ -15645,7 +15645,7 @@ function fr_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/fr-CA.js
+// ../wt-gw-392/node_modules/zod/v4/locales/fr-CA.js
 var error18 = () => {
   const Sizable = {
     string: { unit: "caract\xE8res", verb: "avoir" },
@@ -15758,7 +15758,7 @@ function fr_CA_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/gu.js
+// ../wt-gw-392/node_modules/zod/v4/locales/gu.js
 var error19 = () => {
   const Sizable = {
     string: { unit: "\u0A85\u0A95\u0ACD\u0AB7\u0AB0", verb: "\u0AB9\u0ACB\u0AB5\u0ABE \u0A9C\u0ACB\u0A88\u0A8F" },
@@ -15872,7 +15872,7 @@ function gu_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/he.js
+// ../wt-gw-392/node_modules/zod/v4/locales/he.js
 var error20 = () => {
   const TypeNames = {
     string: { label: "\u05DE\u05D7\u05E8\u05D5\u05D6\u05EA", gender: "f" },
@@ -16074,7 +16074,7 @@ function he_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/hi.js
+// ../wt-gw-392/node_modules/zod/v4/locales/hi.js
 var error21 = () => {
   const Sizable = {
     string: { unit: "\u0905\u0915\u094D\u0937\u0930", verb: "\u0930\u0916\u0928\u0947 \u0915\u0947 \u0932\u093F\u090F" },
@@ -16186,7 +16186,7 @@ function hi_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/hr.js
+// ../wt-gw-392/node_modules/zod/v4/locales/hr.js
 var error22 = () => {
   const Sizable = {
     string: { unit: "znakova", verb: "imati" },
@@ -16313,7 +16313,7 @@ function hr_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/hu.js
+// ../wt-gw-392/node_modules/zod/v4/locales/hu.js
 var error23 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "legyen" },
@@ -16427,7 +16427,7 @@ function hu_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/hy.js
+// ../wt-gw-392/node_modules/zod/v4/locales/hy.js
 function getArmenianPlural(count, one, many) {
   return Math.abs(count) === 1 ? one : many;
 }
@@ -16586,7 +16586,7 @@ function hy_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/id.js
+// ../wt-gw-392/node_modules/zod/v4/locales/id.js
 var error25 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "memiliki" },
@@ -16698,7 +16698,7 @@ function id_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/is.js
+// ../wt-gw-392/node_modules/zod/v4/locales/is.js
 var error26 = () => {
   const Sizable = {
     string: { unit: "stafi", verb: "a\xF0 hafa" },
@@ -16813,7 +16813,7 @@ function is_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/it.js
+// ../wt-gw-392/node_modules/zod/v4/locales/it.js
 var error27 = () => {
   const Sizable = {
     string: { unit: "caratteri", verb: "avere" },
@@ -16927,7 +16927,7 @@ function it_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ja.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ja.js
 var error28 = () => {
   const Sizable = {
     string: { unit: "\u6587\u5B57", verb: "\u3067\u3042\u308B" },
@@ -17040,7 +17040,7 @@ function ja_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ka.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ka.js
 var error29 = () => {
   const Sizable = {
     string: { unit: "\u10E1\u10D8\u10DB\u10D1\u10DD\u10DA\u10DD", verb: "\u10E3\u10DC\u10D3\u10D0 \u10E8\u10D4\u10D8\u10EA\u10D0\u10D5\u10D3\u10D4\u10E1" },
@@ -17158,7 +17158,7 @@ function ka_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/km.js
+// ../wt-gw-392/node_modules/zod/v4/locales/km.js
 var error30 = () => {
   const Sizable = {
     string: { unit: "\u178F\u17BD\u17A2\u1780\u17D2\u179F\u179A", verb: "\u1782\u17BD\u179A\u1798\u17B6\u1793" },
@@ -17274,12 +17274,12 @@ function km_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/kh.js
+// ../wt-gw-392/node_modules/zod/v4/locales/kh.js
 function kh_default() {
   return km_default();
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/kn.js
+// ../wt-gw-392/node_modules/zod/v4/locales/kn.js
 var error31 = () => {
   const Sizable = {
     string: { unit: "\u0C85\u0C95\u0CCD\u0CB7\u0CB0\u0C97\u0CB3\u0CC1", verb: "\u0CB9\u0CCA\u0C82\u0CA6\u0CB2\u0CC1" },
@@ -17395,7 +17395,7 @@ function kn_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ko.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ko.js
 var error32 = () => {
   const Sizable = {
     string: { unit: "\uBB38\uC790", verb: "to have" },
@@ -17512,7 +17512,7 @@ function ko_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/lt.js
+// ../wt-gw-392/node_modules/zod/v4/locales/lt.js
 var capitalizeFirstCharacter = (text3) => {
   return text3.charAt(0).toUpperCase() + text3.slice(1);
 };
@@ -17720,7 +17720,7 @@ function lt_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/mk.js
+// ../wt-gw-392/node_modules/zod/v4/locales/mk.js
 var error34 = () => {
   const Sizable = {
     string: { unit: "\u0437\u043D\u0430\u0446\u0438", verb: "\u0434\u0430 \u0438\u043C\u0430\u0430\u0442" },
@@ -17835,7 +17835,7 @@ function mk_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ms.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ms.js
 var error35 = () => {
   const Sizable = {
     string: { unit: "aksara", verb: "mempunyai" },
@@ -17948,7 +17948,7 @@ function ms_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ne.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ne.js
 var error36 = () => {
   const Sizable = {
     string: { unit: "\u0905\u0915\u094D\u0937\u0930", verb: "\u0939\u0941\u0928\u0941\u092A\u0930\u094D\u091B" },
@@ -18060,7 +18060,7 @@ function ne_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/nl.js
+// ../wt-gw-392/node_modules/zod/v4/locales/nl.js
 var error37 = () => {
   const Sizable = {
     string: { unit: "tekens", verb: "heeft" },
@@ -18176,7 +18176,7 @@ function nl_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/nn.js
+// ../wt-gw-392/node_modules/zod/v4/locales/nn.js
 var error38 = () => {
   const Sizable = {
     string: { unit: "teikn", verb: "\xE5 ha" },
@@ -18290,7 +18290,7 @@ function nn_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/no.js
+// ../wt-gw-392/node_modules/zod/v4/locales/no.js
 var error39 = () => {
   const Sizable = {
     string: { unit: "tegn", verb: "\xE5 ha" },
@@ -18404,7 +18404,7 @@ function no_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ota.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ota.js
 var error40 = () => {
   const Sizable = {
     string: { unit: "harf", verb: "olmal\u0131d\u0131r" },
@@ -18519,7 +18519,7 @@ function ota_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ps.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ps.js
 var error41 = () => {
   const Sizable = {
     string: { unit: "\u062A\u0648\u06A9\u064A", verb: "\u0648\u0644\u0631\u064A" },
@@ -18639,7 +18639,7 @@ function ps_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/pl.js
+// ../wt-gw-392/node_modules/zod/v4/locales/pl.js
 var error42 = () => {
   const Sizable = {
     string: { unit: "znak\xF3w", verb: "mie\u0107" },
@@ -18754,7 +18754,7 @@ function pl_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/pt.js
+// ../wt-gw-392/node_modules/zod/v4/locales/pt.js
 var error43 = () => {
   const Sizable = {
     string: { unit: "caracteres" },
@@ -18898,7 +18898,7 @@ function pt_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/pt-BR.js
+// ../wt-gw-392/node_modules/zod/v4/locales/pt-BR.js
 var error44 = () => {
   const Sizable = {
     string: { unit: "caracteres" },
@@ -19043,7 +19043,7 @@ function pt_BR_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ro.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ro.js
 var error45 = () => {
   const Sizable = {
     string: { unit: "caractere", verb: "s\u0103 aib\u0103" },
@@ -19166,7 +19166,7 @@ function ro_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ru.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ru.js
 function getRussianPlural(count, one, few, many) {
   const absCount = Math.abs(count);
   const lastDigit = absCount % 10;
@@ -19335,7 +19335,7 @@ function ru_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/sk.js
+// ../wt-gw-392/node_modules/zod/v4/locales/sk.js
 var error47 = () => {
   const Sizable = {
     string: { unit: "znakov", verb: "ma\u0165" },
@@ -19452,7 +19452,7 @@ function sk_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/sl.js
+// ../wt-gw-392/node_modules/zod/v4/locales/sl.js
 var error48 = () => {
   const Sizable = {
     string: { unit: "znakov", verb: "imeti" },
@@ -19567,7 +19567,7 @@ function sl_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/sv.js
+// ../wt-gw-392/node_modules/zod/v4/locales/sv.js
 var error49 = () => {
   const Sizable = {
     string: { unit: "tecken", verb: "att ha" },
@@ -19683,7 +19683,7 @@ function sv_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ta.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ta.js
 var error50 = () => {
   const Sizable = {
     string: { unit: "\u0B8E\u0BB4\u0BC1\u0BA4\u0BCD\u0BA4\u0BC1\u0B95\u0BCD\u0B95\u0BB3\u0BCD", verb: "\u0B95\u0BCA\u0BA3\u0BCD\u0B9F\u0BBF\u0BB0\u0BC1\u0B95\u0BCD\u0B95 \u0BB5\u0BC7\u0BA3\u0BCD\u0B9F\u0BC1\u0BAE\u0BCD" },
@@ -19799,7 +19799,7 @@ function ta_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/tg.js
+// ../wt-gw-392/node_modules/zod/v4/locales/tg.js
 var error51 = () => {
   const Sizable = {
     string: { unit: "\u0430\u043B\u043E\u043C\u0430\u0442", verb: "\u0434\u043E\u0448\u0442\u0430 \u0431\u043E\u0448\u0430\u0434" },
@@ -19916,7 +19916,7 @@ function tg_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/th.js
+// ../wt-gw-392/node_modules/zod/v4/locales/th.js
 var error52 = () => {
   const Sizable = {
     string: { unit: "\u0E15\u0E31\u0E27\u0E2D\u0E31\u0E01\u0E29\u0E23", verb: "\u0E04\u0E27\u0E23\u0E21\u0E35" },
@@ -20032,7 +20032,7 @@ function th_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/tk.js
+// ../wt-gw-392/node_modules/zod/v4/locales/tk.js
 var error53 = () => {
   const Sizable = {
     string: { unit: "simwol", verb: "bolmaly" },
@@ -20140,7 +20140,7 @@ function tk_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/tr.js
+// ../wt-gw-392/node_modules/zod/v4/locales/tr.js
 var error54 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "olmal\u0131" },
@@ -20251,7 +20251,7 @@ function tr_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/uk.js
+// ../wt-gw-392/node_modules/zod/v4/locales/uk.js
 var error55 = () => {
   const Sizable = {
     string: { unit: "\u0441\u0438\u043C\u0432\u043E\u043B\u0456\u0432", verb: "\u043C\u0430\u0442\u0438\u043C\u0435" },
@@ -20365,12 +20365,12 @@ function uk_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ua.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ua.js
 function ua_default() {
   return uk_default();
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/ur.js
+// ../wt-gw-392/node_modules/zod/v4/locales/ur.js
 var error56 = () => {
   const Sizable = {
     string: { unit: "\u062D\u0631\u0648\u0641", verb: "\u06C1\u0648\u0646\u0627" },
@@ -20486,7 +20486,7 @@ function ur_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/uz.js
+// ../wt-gw-392/node_modules/zod/v4/locales/uz.js
 var error57 = () => {
   const Sizable = {
     string: { unit: "belgi", verb: "bo\u2018lishi kerak" },
@@ -20600,7 +20600,7 @@ function uz_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/vi.js
+// ../wt-gw-392/node_modules/zod/v4/locales/vi.js
 var error58 = () => {
   const Sizable = {
     string: { unit: "k\xFD t\u1EF1", verb: "c\xF3" },
@@ -20714,7 +20714,7 @@ function vi_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/zh-CN.js
+// ../wt-gw-392/node_modules/zod/v4/locales/zh-CN.js
 var error59 = () => {
   const Sizable = {
     string: { unit: "\u5B57\u7B26", verb: "\u5305\u542B" },
@@ -20829,7 +20829,7 @@ function zh_CN_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/zh-TW.js
+// ../wt-gw-392/node_modules/zod/v4/locales/zh-TW.js
 var error60 = () => {
   const Sizable = {
     string: { unit: "\u5B57\u5143", verb: "\u64C1\u6709" },
@@ -20942,7 +20942,7 @@ function zh_TW_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/locales/yo.js
+// ../wt-gw-392/node_modules/zod/v4/locales/yo.js
 var error61 = () => {
   const Sizable = {
     string: { unit: "\xE0mi", verb: "n\xED" },
@@ -21055,7 +21055,7 @@ function yo_default() {
   };
 }
 
-// ../sc-gateway/node_modules/zod/v4/core/registries.js
+// ../wt-gw-392/node_modules/zod/v4/core/registries.js
 var _a2;
 var $output = /* @__PURE__ */ Symbol("ZodOutput");
 var $input = /* @__PURE__ */ Symbol("ZodInput");
@@ -21105,7 +21105,7 @@ function registry() {
 (_a2 = globalThis).__zod_globalRegistry ?? (_a2.__zod_globalRegistry = registry());
 var globalRegistry = globalThis.__zod_globalRegistry;
 
-// ../sc-gateway/node_modules/zod/v4/core/compile.js
+// ../wt-gw-392/node_modules/zod/v4/core/compile.js
 var INVALID = /* @__PURE__ */ Symbol.for("zod.compile.invalid");
 var FALLBACK_FLAG = /* @__PURE__ */ Symbol.for("zod.compile.fallback");
 var ZodCompileAsyncError = class extends Error {
@@ -22715,7 +22715,7 @@ function generateTransformCheck(doc, ctx, schema, accessor) {
   return accessor;
 }
 
-// ../sc-gateway/node_modules/zod/v4/core/api.js
+// ../wt-gw-392/node_modules/zod/v4/core/api.js
 function snapshotChecks(def) {
   if (def.checks)
     def.checks = [...def.checks];
@@ -23774,7 +23774,7 @@ function _stringFormat(Class2, format, fnOrRegex, _params = {}) {
   return inst;
 }
 
-// ../sc-gateway/node_modules/zod/v4/core/to-json-schema.js
+// ../wt-gw-392/node_modules/zod/v4/core/to-json-schema.js
 function assignProps(target, ...sources) {
   for (const source of sources) {
     for (const key of Reflect.ownKeys(source)) {
@@ -24304,7 +24304,7 @@ var createStandardJSONSchemaMethod = (schema, io, processors = {}) => (params) =
   return finalize(ctx, schema);
 };
 
-// ../sc-gateway/node_modules/zod/v4/core/json-schema-processors.js
+// ../wt-gw-392/node_modules/zod/v4/core/json-schema-processors.js
 var narrowMin = (agg, key, value) => {
   if (agg[key] === void 0 || value > agg[key])
     agg[key] = value;
@@ -25052,7 +25052,7 @@ function toJSONSchema(input2, params) {
   return finalize(ctx, input2);
 }
 
-// ../sc-gateway/node_modules/zod/v4/core/json-schema-generator.js
+// ../wt-gw-392/node_modules/zod/v4/core/json-schema-generator.js
 var JSONSchemaGenerator = class {
   /** @deprecated Access via ctx instead */
   get metadataRegistry() {
@@ -25130,10 +25130,10 @@ var JSONSchemaGenerator = class {
   }
 };
 
-// ../sc-gateway/node_modules/zod/v4/core/json-schema.js
+// ../wt-gw-392/node_modules/zod/v4/core/json-schema.js
 var json_schema_exports = {};
 
-// ../sc-gateway/node_modules/zod/v4/classic/schemas.js
+// ../wt-gw-392/node_modules/zod/v4/classic/schemas.js
 var schemas_exports2 = {};
 __export(schemas_exports2, {
   ZodAny: () => ZodAny,
@@ -25314,7 +25314,7 @@ __export(schemas_exports2, {
   xor: () => xor
 });
 
-// ../sc-gateway/node_modules/zod/v4/classic/checks.js
+// ../wt-gw-392/node_modules/zod/v4/classic/checks.js
 var checks_exports2 = {};
 __export(checks_exports2, {
   endsWith: () => _endsWith,
@@ -25349,7 +25349,7 @@ __export(checks_exports2, {
   uppercase: () => _uppercase
 });
 
-// ../sc-gateway/node_modules/zod/v4/classic/errors.js
+// ../wt-gw-392/node_modules/zod/v4/classic/errors.js
 var _installedErrorProtos = /* @__PURE__ */ new WeakSet([Object.prototype, Error.prototype]);
 function _lazyMethod(proto, key, make) {
   Object.defineProperty(proto, key, {
@@ -25395,7 +25395,7 @@ var ZodRealError = /* @__PURE__ */ $constructor("ZodError", initializer2, void 0
   Parent: Error
 });
 
-// ../sc-gateway/node_modules/zod/v4/classic/parse.js
+// ../wt-gw-392/node_modules/zod/v4/classic/parse.js
 var parse2 = /* @__PURE__ */ _parse(ZodRealError);
 var parseAsync2 = /* @__PURE__ */ _parseAsync(ZodRealError);
 var safeParse2 = /* @__PURE__ */ _safeParse(ZodRealError);
@@ -25409,7 +25409,7 @@ var safeDecode2 = /* @__PURE__ */ _safeDecode(ZodRealError);
 var safeEncodeAsync2 = /* @__PURE__ */ _safeEncodeAsync(ZodRealError);
 var safeDecodeAsync2 = /* @__PURE__ */ _safeDecodeAsync(ZodRealError);
 
-// ../sc-gateway/node_modules/zod/v4/classic/schemas.js
+// ../wt-gw-392/node_modules/zod/v4/classic/schemas.js
 function _ensureDefaultLocale() {
   if (!globalConfig.localeError)
     config(en_default());
@@ -26874,7 +26874,7 @@ function preprocess(fn, schema) {
   });
 }
 
-// ../sc-gateway/node_modules/zod/v4/classic/compat.js
+// ../wt-gw-392/node_modules/zod/v4/classic/compat.js
 var ZodIssueCode = {
   invalid_type: "invalid_type",
   too_big: "too_big",
@@ -26900,7 +26900,7 @@ var ZodFirstPartyTypeKind;
 /* @__PURE__ */ (function(ZodFirstPartyTypeKind2) {
 })(ZodFirstPartyTypeKind || (ZodFirstPartyTypeKind = {}));
 
-// ../sc-gateway/node_modules/zod/v4/classic/iso.js
+// ../wt-gw-392/node_modules/zod/v4/classic/iso.js
 var iso_exports = {};
 __export(iso_exports, {
   ZodISODate: () => ZodISODate,
@@ -26925,7 +26925,7 @@ function duration2(params) {
   return _isoDuration(ZodISODuration, params);
 }
 
-// ../sc-gateway/node_modules/zod/v4/classic/from-json-schema.js
+// ../wt-gw-392/node_modules/zod/v4/classic/from-json-schema.js
 var z = {
   ...schemas_exports2,
   ...checks_exports2,
@@ -27658,7 +27658,7 @@ function fromJSONSchema(schema, params) {
   return convertSchema(normalized, ctx);
 }
 
-// ../sc-gateway/node_modules/zod/v4/core/visit.js
+// ../wt-gw-392/node_modules/zod/v4/core/visit.js
 var RESOLVING = /* @__PURE__ */ Symbol("z.visit/resolving");
 function visit(schema, fnOrHandlers) {
   const fn = typeof fnOrHandlers === "function" ? fnOrHandlers : (node2, rewritten) => {
@@ -27813,7 +27813,7 @@ function visit(schema, fnOrHandlers) {
   return run(schema);
 }
 
-// ../sc-gateway/node_modules/zod/v4/classic/deep-partial.js
+// ../wt-gw-392/node_modules/zod/v4/classic/deep-partial.js
 function deepPartial(schema) {
   return visit(schema, {
     object: (s) => s.partial(),
@@ -27825,7 +27825,7 @@ function deepPartial(schema) {
   });
 }
 
-// ../sc-gateway/node_modules/zod/v4/classic/in-out.js
+// ../wt-gw-392/node_modules/zod/v4/classic/in-out.js
 function withChecks(side, checks) {
   if (!checks?.length)
     return side;
@@ -27855,7 +27855,7 @@ function output(schema) {
   });
 }
 
-// ../sc-gateway/node_modules/zod/v4/classic/coerce.js
+// ../wt-gw-392/node_modules/zod/v4/classic/coerce.js
 var coerce_exports = {};
 __export(coerce_exports, {
   bigint: () => bigint3,
@@ -27880,7 +27880,7 @@ function date4(params) {
   return _coercedDate(ZodDate, params);
 }
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/taxonomy.ts
+// ../wt-gw-392/src/packs/v2/taxonomy.ts
 var THREAT_CATEGORIES = [
   "phishing",
   "credential_theft",
@@ -27987,7 +27987,7 @@ var ORGANISATION_SECTORS = [
 var SECTORS = ["banking", "payments", "government", "logistics", "telecom", "general"];
 var SECTOR_SET = new Set(SECTORS);
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/schema.ts
+// ../wt-gw-392/src/packs/v2/schema.ts
 var PACK_FORMAT = "phish.fi-pack/2";
 var COUNTRY_PATTERN = /^[A-Z]{2}$/;
 var LANGUAGE_PATTERN = /^[a-z]{2,3}(-[A-Za-z0-9]+)*$/;
@@ -28234,6 +28234,8 @@ var caseSchema = external_exports.object({
   body: text(1e4),
   expect: external_exports.object({
     attributed: external_exports.object({ organisation: id, role: external_exports.enum(["impersonated_sender", "impersonated_broker", "credential_issuer", "mentioned", "legitimate_sender"]) }).strict().optional(),
+    /** Organisations that must not be attributed in any role (negative assertion). */
+    notAttributed: external_exports.array(id).optional(),
     findings: external_exports.array(external_exports.enum(["communication_policy_violation", "lookalike_domain", "identification_flow"])).default([]),
     indicators: external_exports.array(id).default([]),
     routeTo: external_exports.array(id).default([])
@@ -28293,7 +28295,7 @@ function packIdOf(country) {
   return country === "global" ? "global" : country.toLowerCase();
 }
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/normalize.ts
+// ../wt-gw-392/src/packs/v2/normalize.ts
 var REVIEW_MONTHS = {
   phrase: 6,
   sender_claim: 6,
@@ -28406,12 +28408,56 @@ function canonicalJson(value) {
   return JSON.stringify(value);
 }
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/repository.ts
+// ../wt-gw-392/src/packs/v2/repository.ts
 var import_yaml2 = __toESM(require_dist());
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/check.ts
+// ../wt-gw-392/src/lib/emailAddresses.ts
+function isLocalChar(code) {
+  return code >= 48 && code <= 57 || // 0-9
+  code >= 65 && code <= 90 || // A-Z
+  code >= 97 && code <= 122 || // a-z
+  code === 46 || // .
+  code === 95 || // _
+  code === 37 || // %
+  code === 43 || // +
+  code === 45;
+}
+function isLetter(code) {
+  return code >= 65 && code <= 90 || code >= 97 && code <= 122;
+}
+function isDomainChar(code) {
+  return isLetter(code) || code >= 48 && code <= 57 || code === 46 || code === 45;
+}
+function findEmailAddresses(text3) {
+  const found = [];
+  let from = 0;
+  let at = text3.indexOf("@", from);
+  while (at !== -1) {
+    let start = at;
+    while (start > from && isLocalChar(text3.charCodeAt(start - 1))) start--;
+    const end = start < at ? emailEnd(text3, at) : -1;
+    if (end !== -1) {
+      found.push(text3.slice(start, end));
+      from = end;
+    }
+    at = text3.indexOf("@", Math.max(at + 1, from));
+  }
+  return found;
+}
+function emailEnd(text3, at) {
+  let domainEnd = at + 1;
+  while (domainEnd < text3.length && isDomainChar(text3.charCodeAt(domainEnd))) domainEnd++;
+  for (let dot = domainEnd - 1; dot >= at + 2; dot--) {
+    if (text3.charCodeAt(dot) !== 46) continue;
+    let end = dot + 1;
+    while (end < domainEnd && isLetter(text3.charCodeAt(end))) end++;
+    if (end - (dot + 1) >= 2) return end;
+  }
+  return -1;
+}
+
+// ../wt-gw-392/src/packs/v2/check.ts
 var import_tldts = __toESM(require_cjs());
-var EMAIL_PATTERN = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
 var IPV4_PATTERN = /\b(?:\d{1,3}\.){3}\d{1,3}\b/;
 var RESERVED_EXAMPLE_DOMAIN = /(^|\.)(example|test|invalid|localhost)$|(^|\.)example\.[a-z]{2,}$/;
 var PHRASE_LIKE = new Set(PHRASE_LIKE_TYPES);
@@ -28622,7 +28668,7 @@ function checkPrivacy(doc, emit) {
   doc.hints.forEach((hint, index) => free.push([`hints.${index}.text`, hint.text]));
   doc.cases.forEach((testCase, index) => {
     for (const field of ["from", "subject", "body"]) {
-      for (const address of testCase[field].match(EMAIL_PATTERN) ?? []) {
+      for (const address of findEmailAddresses(testCase[field])) {
         const domain2 = address.split("@")[1].toLowerCase();
         if (!RESERVED_EXAMPLE_DOMAIN.test(domain2)) {
           emit("error", "case_real_address", `cases.${index}.${field}`, `Test cases may only use reserved example domains (${address})`);
@@ -28631,7 +28677,7 @@ function checkPrivacy(doc, emit) {
     }
   });
   for (const [path, value] of free) {
-    if (value.match(EMAIL_PATTERN)) emit("error", "personal_data_email", path, "Email addresses are only allowed in destinations and maintainers");
+    if (findEmailAddresses(value).length > 0) emit("error", "personal_data_email", path, "Email addresses are only allowed in destinations and maintainers");
     if (IPV4_PATTERN.test(value)) emit("error", "personal_data_ip", path, "IP addresses are not allowed in pack text");
   }
 }
@@ -28725,6 +28771,15 @@ function checkPackSet(packs) {
 }
 function checkSetReferences(document, definitions, emit) {
   const known = (organisationId) => definitions.has(organisationId);
+  document.cases.forEach((testCase, index) => {
+    (testCase.expect.notAttributed ?? []).forEach((organisationId, orgIndex) => {
+      const at = `cases.${index}.expect.notAttributed.${orgIndex}`;
+      if (!known(organisationId)) emit("error", "unknown_organisation", at, `${organisationId} is not defined in any pack`);
+      if (testCase.expect.attributed?.organisation === organisationId) {
+        emit("error", "case_contradiction", at, `${organisationId} is both expected and not expected to be attributed`);
+      }
+    });
+  });
   document.indicators.forEach((indicator, index) => {
     indicator.organisations.forEach((organisationId, orgIndex) => {
       if (!known(organisationId)) emit("error", "unknown_organisation", `indicators.${index}.organisations.${orgIndex}`, `${organisationId} is not defined in any pack`);
@@ -28749,11 +28804,11 @@ function checkSetReferences(document, definitions, emit) {
   });
 }
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/load.ts
+// ../wt-gw-392/src/packs/v2/load.ts
 var import_node_path = require("node:path");
 var import_yaml = __toESM(require_dist());
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/simpleOrganisation.ts
+// ../wt-gw-392/src/packs/v2/simpleOrganisation.ts
 var import_node_crypto = require("node:crypto");
 var EVIDENCE_KINDS = ["official_site", "official_register", "organisation_statement"];
 var DEFAULT_RELATIONSHIP = "owned";
@@ -28985,7 +29040,7 @@ function expandSimpleOrganisation(organisationId, data) {
   return { organisations: [organisation], destinations, sources, paths, issues, migrationKeys };
 }
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/load.ts
+// ../wt-gw-392/src/packs/v2/load.ts
 var HEADER_FILE = "pack.yaml";
 function loadPackFiles(directory, files) {
   const issues = [];
@@ -29240,7 +29295,7 @@ function issueMessage(issue2, root, data, field) {
   }
 }
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/repository.ts
+// ../wt-gw-392/src/packs/v2/repository.ts
 var PACK_DIRECTORY = /^([a-z]{2}|global)$/;
 var CONSENT_FILE = /^i18n\/consent\/([a-z]{2,3}(?:-[A-Za-z0-9]+)*)\.yaml$/;
 var consentTemplateSchema = external_exports.object({
@@ -29305,7 +29360,7 @@ function loadRepositoryFiles(files) {
   return { packs, consentTemplates, issues, ok: !issues.some((issue2) => issue2.severity === "error") };
 }
 
-// ../sc-gateway/.worktrees/simple-org/src/packs/v2/contribution.ts
+// ../wt-gw-392/src/packs/v2/contribution.ts
 var MAINTAINER_ONLY_KIND = "maintainer_attestation";
 var MAINTAINER_ONLY_DESTINATION_FIELDS = ["localizedNames", "publicSourceUrl", "scope", "notes"];
 var PUBLIC_DESTINATION_SOURCE_KINDS = /* @__PURE__ */ new Set(["official_site", "organisation_statement"]);
@@ -29609,7 +29664,7 @@ function checkOrganisationChange(base, head, change, loaded) {
     }
     for (const testCase of document.cases) {
       const routes = testCase.expect.routeTo.filter((entry) => ownDestinations.has(entry));
-      if (testCase.expect.attributed?.organisation === id2 || routes.length > 0) {
+      if (testCase.expect.attributed?.organisation === id2 || testCase.expect.notAttributed?.includes(id2) || routes.length > 0) {
         affected.push({ kind: "case", pack: document.id, id: testCase.id, reason: routes.some((entry) => destinationsRemoved.includes(entry)) ? "expects a removed destination" : `tests ${id2}` });
       }
     }
@@ -29710,7 +29765,7 @@ function checkContribution(base, head) {
   return { ok, issues, organisations };
 }
 
-// ../sc-gateway/.worktrees/simple-org/scripts/packs-contribution-check.ts
+// ../wt-gw-392/scripts/packs-contribution-check.ts
 function argument(name) {
   const index = process.argv.indexOf(name);
   const value = index >= 0 ? process.argv[index + 1] : void 0;
