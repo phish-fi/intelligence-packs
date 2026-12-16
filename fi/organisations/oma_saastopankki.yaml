@@ -7,6 +7,10 @@ domains:
 aliases:
   - value: Oma Säästöpankki
     match: token_stem
+  - value: Oma Säästöpank
+    match: token_stem
+  - value: Oma Saastopank
+    match: token_stem
   - OmaSp
 threatCategories:
   - credential_theft.online_banking

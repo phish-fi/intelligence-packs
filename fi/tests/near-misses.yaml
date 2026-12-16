@@ -1,0 +1,45 @@
+# Near misses: ordinary Finnish words that look like an organisation name or one
+# of its stems and must not be attributed to it. Synthetic.
+cases:
+  - id: fi.case.near_miss_kanta_asiakas
+    synthetic: true
+    lang: fi
+    from: "+358000000121"
+    body: "Sinulla on 4 652 Kanta-asiakaspistettä. Kanta-asiakkaana saat edun kaikista toimipaikoista: https://pisteet.example/edut"
+    expect:
+      notAttributed: [kela]
+  - id: fi.case.near_miss_s_ryhma_account
+    synthetic: true
+    lang: fi
+    from: "+358000000122"
+    body: "S-ryhmän tilisi: vahvista henkilöllisyytesi pankkitunnuksilla: https://tili.example/vahvista"
+    expect:
+      notAttributed: [s_pankki]
+  - id: fi.case.near_miss_saasto_pankkitili
+    synthetic: true
+    lang: fi
+    from: "+358000000123"
+    body: "Siirrä säästö pankkitilille ennen kuun loppua."
+    expect:
+      notAttributed: [saastopankki, oma_saastopankki]
+  - id: fi.case.near_miss_veroilmoitus
+    synthetic: true
+    lang: fi
+    from: "+358000000124"
+    body: "Esitäytetty veroilmoitus on valmis. Tarkista verotiedot ja verokortti ajoissa."
+    expect:
+      notAttributed: [vero]
+  - id: fi.case.near_miss_tapiola_district
+    synthetic: true
+    lang: fi
+    from: "+358000000125"
+    body: "Tapiolan uimahalli on suljettu huoltotöiden vuoksi."
+    expect:
+      notAttributed: [lahitapiola.fi]
+  - id: fi.case.near_miss_pankkitunnukset
+    synthetic: true
+    lang: fi
+    from: "+358000000126"
+    body: "Pankkitunnuksesi vanhenevat. Kirjaudu pankkitunnuksillasi ja uusi ne."
+    expect:
+      notAttributed: [op, s_pankki, pop_pankki, nordea]

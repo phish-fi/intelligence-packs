@@ -11,6 +11,8 @@ aliases:
     weight: medium
   - value: Verohallinto
     match: token_stem
+  - value: Verohallin
+    match: token_stem
   - value: OmaVero
     match: token_stem
   - value: Skatteförvaltningen

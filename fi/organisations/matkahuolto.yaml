@@ -7,7 +7,7 @@ domains:
 aliases:
   - value: Matkahuolto
     match: token_stem
-  - value: Matkahuollo
+  - value: Matkahuol
     match: token_stem
 threatCategories:
   - payment_card_theft

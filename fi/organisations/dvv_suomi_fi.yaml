@@ -11,9 +11,15 @@ organisations:
       - value: Suomi.fi
       - value: Suomi.fi-tunnistus
         match: token_stem
+      - value: Suomi.fi-tunnistu
+        match: token_stem
       - value: Suomi.fi-tunnistautuminen
         match: token_stem
       - value: Suomi.fi-palvelut
+        match: token_stem
+      - value: Suomi.fi-palvelu
+        match: token_stem
+      - value: Suomifi
         match: token_stem
     threatCategories:
       - credential_theft.online_banking

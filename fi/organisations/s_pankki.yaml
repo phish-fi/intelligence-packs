@@ -7,6 +7,10 @@ domains:
 aliases:
   - value: S-Pankki
     match: token_stem
+  - value: S-Pank
+    match: token_stem
+  - value: S Pank
+    match: token_stem
   - S-Bank
   - value: S-mobiili
     kind: auth_product

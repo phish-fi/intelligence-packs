@@ -6,3 +6,8 @@ domains:
     source: site-microsoft-com
 aliases:
   - microsoft
+  - value: SharePoint
+    match: token_stem
+  - value: OneDrive
+    match: token_stem
+  - Office 365

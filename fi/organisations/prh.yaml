@@ -9,6 +9,8 @@ aliases:
     weight: medium
   - value: Patentti- ja rekisterihallitus
     match: token_stem
+  - value: Patentti- ja rekisterihallitu
+    match: token_stem
   - value: Kaupparekisteri
     match: token_stem
     weight: low

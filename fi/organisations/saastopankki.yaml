@@ -7,6 +7,12 @@ domains:
 aliases:
   - value: Säästöpankki
     weight: low
+  - value: Säästöpank
+    match: token_stem
+    weight: low
+  - value: Saastopank
+    match: token_stem
+    weight: low
   - value: Säästöpankkiryhmä
     match: token_stem
 threatCategories:

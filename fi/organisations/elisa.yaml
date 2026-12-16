@@ -16,6 +16,8 @@ aliases:
   - value: OmaElisa
     match: token_stem
   - Elisa Viihde
+  - value: Elisa Viih
+    match: token_stem
   - Elisa Oyj
 threatCategories:
   - payment_card_theft

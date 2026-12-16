@@ -8,16 +8,24 @@ domains:
     source: site-osuuspankki-fi
 aliases:
   - OP
-  - OP-ryhmä
+  - value: OP-ryhmä
+    match: token_stem
   - OP Financial Group
   - value: OP Pankki
     match: token_stem
-  - OP Asiakaspalvelu
-  - OP-Pohjola
+  - value: OP Pank
+    match: token_stem
+  - value: OP Asiakaspalvelu
+    match: token_stem
+  - value: OP-Pohjola
+    match: token_stem
   - value: Osuuspankki
+    match: token_stem
+  - value: Osuuspank
     match: token_stem
   - op.fi
   - value: OP-mobiili
+    match: token_stem
     kind: auth_product
   - value: Pohjola
     weight: low

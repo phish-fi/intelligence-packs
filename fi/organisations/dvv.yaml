@@ -12,7 +12,15 @@ aliases:
   - value: Väestörekisterikeskus
     match: token_stem
     weight: low
+  - value: Väestörekisterikesku
+    match: token_stem
+    weight: low
+  - value: Vaestorekisterikesku
+    match: token_stem
+    weight: low
   - value: Suomi.fi-viestit
+    match: token_stem
+  - value: Suomi.fi-viest
     match: token_stem
 threatCategories:
   - credential_theft.online_banking

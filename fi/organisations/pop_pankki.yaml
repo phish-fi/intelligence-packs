@@ -7,6 +7,8 @@ domains:
 aliases:
   - value: POP Pankki
     match: token_stem
+  - value: POP Pank
+    match: token_stem
 threatCategories:
   - credential_theft.online_banking
   - authentication_abuse.code_theft

@@ -8,7 +8,10 @@ aliases:
   - DNA
   - DNA Oyj
   - DNA Kauppa
-  - DNA Asiakaspalvelu
+  - value: DNA Kaup
+    match: token_stem
+  - value: DNA Asiakaspalvelu
+    match: token_stem
 threatCategories:
   - payment_card_theft
   - personal_data_theft

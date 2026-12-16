@@ -1,0 +1,115 @@
+# Organisation names in inflected Finnish forms. Finnish
+# changes the end of a word in many ways (consonant gradation pankki/pankin,
+# hallinto/hallinnon, -us/-uksen, -nen/-sen), so a `token_stem` alias is the part
+# that stays the same in every form ("Osuuspank", "Verohallin"). Each case uses a
+# form that the full-name alias alone does not match. Synthetic: wording follows
+# real Finnish smishing, the domains are reserved examples, `from` is a bare
+# phone number as for screenshot reports, so attribution is `mentioned`.
+cases:
+  - id: fi.case.inflected_vero_chooser
+    synthetic: true
+    lang: fi
+    from: "+358000000101"
+    body: "Olet tunnistautumassa palveluun: Verohallinnon asiointipalvelu. Valitse tunnistustapa."
+    expect:
+      attributed: { organisation: vero, role: mentioned }
+      findings: [identification_flow]
+  - id: fi.case.inflected_vero_refund
+    synthetic: true
+    lang: fi
+    from: "+358000000102"
+    body: "Sinulle on myönnetty veronpalautus. Vahvista tilitietosi Verohallinnolle 24 tunnin kuluessa: https://palautus.example/vero"
+    expect:
+      attributed: { organisation: vero, role: mentioned }
+  - id: fi.case.inflected_osuuspankki
+    synthetic: true
+    lang: fi
+    from: "+358000000103"
+    body: "Osuuspankin turvailmoitus: tililläsi havaittiin epätavallista toimintaa. Tarkista tiedot: https://turva.example/op"
+    expect:
+      attributed: { organisation: op, role: mentioned }
+  - id: fi.case.inflected_op_pankki
+    synthetic: true
+    lang: fi
+    from: "+358000000104"
+    body: "OP Pankin asiakkaana sinun tulee päivittää tietosi. Päivitä tästä: https://paivitys.example/op"
+    expect:
+      attributed: { organisation: op, role: mentioned }
+  - id: fi.case.inflected_s_pankki
+    synthetic: true
+    lang: fi
+    from: "+358000000105"
+    body: "S-Pankin tunnuslukusi vanhenevat. Uusi ne heti: https://tunnus.example/s"
+    expect:
+      attributed: { organisation: s_pankki, role: mentioned }
+  - id: fi.case.spaced_s_pankki
+    synthetic: true
+    lang: fi
+    from: "+358000000106"
+    body: "S PANKKI: Korttisi on suljettu turvallisuussyistä. Avaa kortti: https://kortti.example/s"
+    expect:
+      attributed: { organisation: s_pankki, role: mentioned }
+  - id: fi.case.inflected_pop_pankki
+    synthetic: true
+    lang: fi
+    from: "+358000000107"
+    body: "POP Pankin verkkopalvelu päivittyy. Kirjaudu vahvistaaksesi: https://pop.example/kirjaudu"
+    expect:
+      attributed: { organisation: pop_pankki, role: mentioned }
+  - id: fi.case.inflected_oma_saastopankki
+    synthetic: true
+    lang: fi
+    from: "+358000000108"
+    body: "Oma Säästöpankin asiakaspalvelu: vahvista henkilöllisyytesi: https://omasp.example/vahvista"
+    expect:
+      attributed: { organisation: oma_saastopankki, role: mentioned }
+  - id: fi.case.inflected_matkahuolto
+    synthetic: true
+    lang: fi
+    from: "+358000000109"
+    body: "Matkahuollon paketti odottaa noutoa. Maksa toimitusmaksu 1,99 €: https://nouto.example/mh"
+    expect:
+      attributed: { organisation: matkahuolto, role: mentioned }
+  - id: fi.case.inflected_omakanta
+    synthetic: true
+    lang: fi
+    from: "+358000000110"
+    body: "Omakannassa on sinulle uusi viesti. Lue viesti: https://kanta.example/viesti"
+    expect:
+      attributed: { organisation: kela, role: mentioned }
+  - id: fi.case.inflected_kansanelakelaitos
+    synthetic: true
+    lang: fi
+    from: "+358000000111"
+    body: "Kansaneläkelaitoksen päätös: sinulle on maksettava tukea. Vahvista tilinumero: https://tuki.example/paatos"
+    expect:
+      attributed: { organisation: kela, role: mentioned }
+  - id: fi.case.inflected_suomi_fi_tunnistus
+    synthetic: true
+    lang: fi
+    from: "+358000000112"
+    body: "Suomi.fi-tunnistuksen voimassaolo päättyy. Uusi tunnistus: https://tunnistus.example/uusi"
+    expect:
+      attributed: { organisation: dvv_suomi_fi, role: impersonated_broker }
+      findings: [identification_flow]
+  - id: fi.case.suomifi_no_dot
+    synthetic: true
+    lang: fi
+    from: "+358000000113"
+    body: "suomifi: sinulla on lukematon viesti viranomaiselta. Avaa: https://viesti.example/a"
+    expect:
+      attributed: { organisation: dvv_suomi_fi, role: mentioned }
+  - id: fi.case.inflected_prh
+    synthetic: true
+    lang: fi
+    from: "+358000000114"
+    body: "Patentti- ja rekisterihallituksen muistutus: yrityksesi tiedot on päivitettävä. Päivitä: https://yritys.example/prh"
+    expect:
+      attributed: { organisation: prh, role: mentioned }
+  - id: fi.case.inflected_vaestorekisterikeskus
+    synthetic: true
+    lang: fi
+    from: "+358000000115"
+    body: "Väestörekisterikeskuksen ilmoitus: osoitetietosi ovat vanhentuneet. Päivitä: https://osoite.example/vrk"
+    expect:
+      attributed: { organisation: dvv, role: mentioned }

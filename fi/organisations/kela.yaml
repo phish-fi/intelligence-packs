@@ -20,12 +20,22 @@ aliases:
     match: token_stem
   - value: Kansaneläkelaitos
     match: token_stem
+  - value: Kansaneläkelaito
+    match: token_stem
+  - value: Kansanelakelaito
+    match: token_stem
   - FPA
   - value: Omakanta
     match: token_stem
+  - value: Omakan
+    match: token_stem
   - value: Kanta-palvelut
     match: token_stem
+  - value: Kanta-palvelu
+    match: token_stem
   - value: MyKanta
+    match: token_stem
+  - value: MyKan
     match: token_stem
 threatCategories:
   - credential_theft.online_banking
