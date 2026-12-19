@@ -7,5 +7,5 @@ destinationGroups:
       - nordea.phishing_report_fi
       - s_pankki.phishing_report_fi
       - oma_saastopankki.phishing_report_fi
-    primary: nordea.phishing_report_fi
+    primary: op.phishing_report_fi
     source: owner-2026-10-28-bank-intake
