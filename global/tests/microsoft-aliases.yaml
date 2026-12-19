@@ -1,0 +1,35 @@
+# Microsoft product aliases match only outside e-mail addresses. Synthetic:
+# domains are reserved examples, wording follows Finnish lures and benign mail.
+cases:
+  - id: global.case.microsoft_sharepoint_fi
+    synthetic: true
+    lang: fi
+    from: "+358000000131"
+    body: "SharePointissa on sinulle jaettu asiakirja. Avaa asiakirja ja kirjaudu sisään: https://sharepoint-esim.example/jaettu"
+    expect:
+      attributed: { organisation: microsoft, role: mentioned }
+  - id: global.case.microsoft_office365_fi
+    synthetic: true
+    lang: fi
+    from: "+358000000132"
+    body: "Office 365 -tilisi salasana vanhenee tänään. Vahvista salasana: https://office365-esim.example/vahvista"
+    expect:
+      attributed: { organisation: microsoft, role: mentioned }
+  # A scammer's own mailbox at @outlook.com or an @office365 address is not a Microsoft mention.
+  # Reserved example domains stand in for those real domains (pack cases may not use real addresses).
+  - id: global.case.microsoft_not_email_addresses
+    synthetic: true
+    lang: fi
+    from: "Palvelu <viestit@outlook.example>"
+    body: "Lähettäjä: myyja@outlook.example\nVahvistus: tuki@office.365.example\nJakolinkki: jaot@sharepoint.example\nVastaa viestiin."
+    expect:
+      notAttributed: [microsoft]
+  # Benign English "outlook" (financial or weather outlook) must not attribute Microsoft.
+  # Measured on 1,239 benign email-cpu heldout+validation emails: 14 matched a bare Outlook alias.
+  - id: global.case.microsoft_benign_outlook_word
+    synthetic: true
+    lang: en
+    from: "+358000000133"
+    body: "Market commentary: the company's outlook for next year is cautiously positive. The weather outlook is also mild."
+    expect:
+      notAttributed: [microsoft]
