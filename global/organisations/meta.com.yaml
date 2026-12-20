@@ -22,12 +22,18 @@ aliases:
     match: token_stem
     weight: low
   # The company's own short name and the page names phishing kits copy ("Meta for Business | Page Appeal",
-  # "Meta Business Help Centre", "Meta Privacy Center"), as seen on Meta business-page phishing kits.
-  - Meta
-  - Meta for Business
-  - Meta Business Help Centre
-  - Meta Business Help Center
-  - Meta Privacy Center
+  # "Meta Business Help Centre", "Meta Privacy Center"), as seen on Meta business-page phishing kits. Low for the same
+  # reason as Facebook above: until Meta's mail domains are listed, a genuine sender using these names is no impersonation.
+  - value: Meta
+    weight: low
+  - value: Meta for Business
+    weight: low
+  - value: Meta Business Help Centre
+    weight: low
+  - value: Meta Business Help Center
+    weight: low
+  - value: Meta Privacy Center
+    weight: low
   - Meta Business
   - Meta Business Suite
   - Meta Verified
