@@ -47,4 +47,12 @@ identificationSystems:
       - fi.banking.phrase.pay_in_netbank
       - fi.banking.link_purpose.identify_fi
       - fi.banking.link_purpose.identify_url
+    # A page that offers every bank targets the customers of all Finnish banks, not of the one bank in the picture.
+    # A name for reports only: not an organisation, never a credential issuer, never a destination.
+    targetGroup:
+      id: fi.monipankki
+      name: Monipankki
+      label:
+        fi: Monipankkikalastelu
+        en: Multi-bank phishing
     source: owner-2026-10-28
