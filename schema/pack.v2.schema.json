@@ -587,6 +587,46 @@
                   "pattern": "^[a-z0-9][a-z0-9_.-]{1,95}$"
                 }
               },
+              "targetGroup": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9_.-]{1,95}$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 64
+                  },
+                  "label": {
+                    "type": "object",
+                    "properties": {
+                      "fi": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 128
+                      },
+                      "en": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 128
+                      }
+                    },
+                    "required": [
+                      "fi",
+                      "en"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "id",
+                  "name",
+                  "label"
+                ],
+                "additionalProperties": false
+              },
               "source": {
                 "type": "string",
                 "pattern": "^[a-z0-9][a-z0-9_.-]{1,95}$"
@@ -2612,6 +2652,46 @@
                   "type": "string",
                   "pattern": "^[a-z0-9][a-z0-9_.-]{1,95}$"
                 }
+              },
+              "targetGroup": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9_.-]{1,95}$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 64
+                  },
+                  "label": {
+                    "type": "object",
+                    "properties": {
+                      "fi": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 128
+                      },
+                      "en": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 128
+                      }
+                    },
+                    "required": [
+                      "fi",
+                      "en"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "id",
+                  "name",
+                  "label"
+                ],
+                "additionalProperties": false
               },
               "source": {
                 "type": "string",

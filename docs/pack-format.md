@@ -112,6 +112,13 @@ The engine reports a flow when a flow marker fires together with a relying
 party, broker, claimed issuer, a page naming at least 3 issuers, or another
 impersonated sender with a credential-specific marker.
 
+A system with at least 3 credential issuers may also declare a `targetGroup`:
+an `id`, a `name` and a `label` in Finnish and English. A fake page that
+offers every issuer targets the customers of all of them, and the group is
+the name reports use for that. It is only a name: not an organisation, never
+a credential issuer and never a destination, so it needs an id that no
+organisation has.
+
 ## Destinations
 
 `kind: organisation` reports impersonation of `organisation` to its own
