@@ -7,6 +7,14 @@ cases:
     body: "Klarnan ostoksesi on pysäytetty. Vahvista henkilötietosi ja korttisi tiedot 12 tunnin kuluessa: https://klarna-vahvista.example/fi"
     expect:
       attributed: { organisation: klarna.com, role: mentioned }
+  - id: global.case.email_klarna_verify_details
+    synthetic: true
+    lang: fi
+    from: "Klarna <tuki@klarna-esim.example>"
+    subject: "TOIMENPIDE VAADITAAN: Vahvista tietosi"
+    body: "Hei, suoritamme parhaillaan turvallisuuspäivityksiä järjestelmäämme. Vahvista henkilötietosi kahden minuutin kuluessa: https://klarna-esim.example/vahvista"
+    expect:
+      attributed: { organisation: klarna.com, role: impersonated_sender }
   - id: global.case.sms_postnord_parcel_fi
     synthetic: true
     lang: fi
